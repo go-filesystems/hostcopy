@@ -4,5 +4,5 @@ go 1.27.4
 
 require (
 	github.com/go-filesystems/interface v0.6.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
